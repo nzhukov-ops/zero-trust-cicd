@@ -3,7 +3,7 @@
 </div>
 
 <div align="left">
-  ⬅️ Back to <a href="https://github.com/devops-uz-support#track-c"><b>DevOps Portfolio</b></a> &nbsp;·&nbsp; <b>Topic:</b> delivery &nbsp;·&nbsp; <a href="https://github.com/devops-uz-support/helm-platform-charts"><b>helm-platform-charts</b></a> &nbsp;·&nbsp; <a href="https://github.com/devops-uz-support/gitops-flux-canary"><b>gitops-flux-canary</b></a>
+  ⬅️ Back to <a href="https://github.com/nzhukov-ops#track-c"><b>DevOps Portfolio</b></a> &nbsp;·&nbsp; <b>Topic:</b> delivery &nbsp;·&nbsp; <a href="https://github.com/nzhukov-ops/helm-platform-charts"><b>helm-platform-charts</b></a> &nbsp;·&nbsp; <a href="https://github.com/nzhukov-ops/gitops-flux-canary"><b>gitops-flux-canary</b></a>
 </div>
 
 <div align="center">
@@ -22,7 +22,7 @@
 [![Trivy](https://img.shields.io/badge/SCAN-TRIVY%20CVE-1904DA?style=for-the-badge)](#features)
 
 <p>
-  <a href="https://github.com/devops-uz-support/zero-trust-cicd/actions/workflows/ci.yml"><img src="https://github.com/devops-uz-support/zero-trust-cicd/actions/workflows/ci.yml/badge.svg" alt="Dockerfile &amp; Pipeline Lint" /></a>
+  <a href="https://github.com/nzhukov-ops/zero-trust-cicd/actions/workflows/ci.yml"><img src="https://github.com/nzhukov-ops/zero-trust-cicd/actions/workflows/ci.yml/badge.svg" alt="Dockerfile &amp; Pipeline Lint" /></a>
   &nbsp;·&nbsp;
   <img src="https://img.shields.io/badge/CHECKS-HADOLINT%20%7C%20YAMLLINT%20%7C%20KUBECONFORM-10B981?style=flat-square" alt="Checks: hadolint, yamllint, kubeconform" />
 </p>
@@ -40,7 +40,7 @@
 <p>
   <a href="#deploy"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20QUICK%20START-0066FF?style=for-the-badge" alt="Quick Start" /></a>
   <a href="pipeline/.gitlab-ci.yml"><img src="https://img.shields.io/badge/INSPECT%20PIPELINE-181717?style=for-the-badge&logo=gitlab&logoColor=white" alt="Inspect Pipeline" /></a>
-  <a href="https://github.com/devops-uz-support#projects"><img src="https://img.shields.io/badge/%E2%AC%85%20ALL%20REPOS-10B981?style=for-the-badge" alt="All Repos" /></a>
+  <a href="https://github.com/nzhukov-ops#projects"><img src="https://img.shields.io/badge/%E2%AC%85%20ALL%20REPOS-10B981?style=for-the-badge" alt="All Repos" /></a>
 </p>
 
 </div>
@@ -59,7 +59,7 @@ Separates **artifact creation (CI)** from **cluster deployment (GitOps)**. Every
 | **Privileged Job Pods** | **0 privileged job pods** — isolated remote BuildKit |
 | **Rebuild Drift** | **1x immutable build** promoted across all environments |
 
-> 🚀 Topic: **delivery** — feeds directly into **[gitops-flux-canary →](https://github.com/devops-uz-support/gitops-flux-canary)**.
+> 🚀 Topic: **delivery** — feeds directly into **[gitops-flux-canary →](https://github.com/nzhukov-ops/gitops-flux-canary)**.
 
 ---
 
@@ -186,15 +186,15 @@ Built-in garbage collection caps cache growth automatically on the persistent PV
 <div align="center">
 
 <p>
-  <a href="https://github.com/devops-uz-support#track-c">🏠 <b>Back to Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/devops-uz-support/helm-platform-charts"><b>helm-platform-charts</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/devops-uz-support/gitops-flux-canary"><b>gitops-flux-canary</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops#track-c">🏠 <b>Back to Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops/helm-platform-charts"><b>helm-platform-charts</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops/gitops-flux-canary"><b>gitops-flux-canary</b></a> &nbsp;·&nbsp;
   <a href="#deploy">quick start</a> &nbsp;·&nbsp;
   <a href="#security">security</a> &nbsp;·&nbsp;
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Maintained by <a href="https://devops-uz-support.github.io">Nick Zhukov</a> (<a href="https://github.com/devops-uz-support">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Topic: delivery.</b></p>
+<p><b>Maintained by <a href="https://nzhukov-ops.github.io">Nick Zhukov</a> (<a href="https://github.com/nzhukov-ops">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Topic: delivery.</b></p>
 
 <p><sub>#CICD &nbsp;·&nbsp; #GitLabCI &nbsp;·&nbsp; #BuildKit &nbsp;·&nbsp; #Trivy &nbsp;·&nbsp; #ZeroTrust</sub></p>
 

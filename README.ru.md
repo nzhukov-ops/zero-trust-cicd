@@ -3,7 +3,7 @@
 </div>
 
 <div align="left">
-  ⬅️ Назад к <a href="https://github.com/devops-uz-support/devops-uz-support/blob/main/README.ru.md#track-c"><b>DevOps-портфолио</b></a> &nbsp;·&nbsp; <b>Тег:</b> delivery &nbsp;·&nbsp; <a href="https://github.com/devops-uz-support/helm-platform-charts/blob/main/README.ru.md"><b>helm-platform-charts</b></a> &nbsp;·&nbsp; <a href="https://github.com/devops-uz-support/gitops-flux-canary/blob/main/README.ru.md"><b>gitops-flux-canary</b></a>
+  ⬅️ Назад к <a href="https://github.com/nzhukov-ops/nzhukov-ops/blob/main/README.ru.md#track-c"><b>DevOps-портфолио</b></a> &nbsp;·&nbsp; <b>Тег:</b> delivery &nbsp;·&nbsp; <a href="https://github.com/nzhukov-ops/helm-platform-charts/blob/main/README.ru.md"><b>helm-platform-charts</b></a> &nbsp;·&nbsp; <a href="https://github.com/nzhukov-ops/gitops-flux-canary/blob/main/README.ru.md"><b>gitops-flux-canary</b></a>
 </div>
 
 <div align="center">
@@ -22,7 +22,7 @@
 [![Trivy](https://img.shields.io/badge/СКАН-TRIVY%20CVE-1904DA?style=for-the-badge)](#features)
 
 <p>
-  <a href="https://github.com/devops-uz-support/zero-trust-cicd/actions/workflows/ci.yml"><img src="https://github.com/devops-uz-support/zero-trust-cicd/actions/workflows/ci.yml/badge.svg" alt="Dockerfile &amp; Pipeline Lint" /></a>
+  <a href="https://github.com/nzhukov-ops/zero-trust-cicd/actions/workflows/ci.yml"><img src="https://github.com/nzhukov-ops/zero-trust-cicd/actions/workflows/ci.yml/badge.svg" alt="Dockerfile &amp; Pipeline Lint" /></a>
   &nbsp;·&nbsp;
   <img src="https://img.shields.io/badge/CHECKS-HADOLINT%20%7C%20YAMLLINT%20%7C%20KUBECONFORM-10B981?style=flat-square" alt="Проверки: hadolint, yamllint, kubeconform" />
 </p>
@@ -40,7 +40,7 @@
 <p>
   <a href="#deploy"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20БЫСТРЫЙ%20СТАРТ-0066FF?style=for-the-badge" alt="Быстрый старт" /></a>
   <a href="pipeline/.gitlab-ci.yml"><img src="https://img.shields.io/badge/СМОТРЕТЬ%20ПАЙПЛАЙН-181717?style=for-the-badge&logo=gitlab&logoColor=white" alt="Смотреть пайплайн" /></a>
-  <a href="https://github.com/devops-uz-support/devops-uz-support/blob/main/README.ru.md#projects"><img src="https://img.shields.io/badge/%E2%AC%85%20ВСЕ%20РЕПО-10B981?style=for-the-badge" alt="Все репо" /></a>
+  <a href="https://github.com/nzhukov-ops/nzhukov-ops/blob/main/README.ru.md#projects"><img src="https://img.shields.io/badge/%E2%AC%85%20ВСЕ%20РЕПО-10B981?style=for-the-badge" alt="Все репо" /></a>
 </p>
 
 </div>
@@ -59,7 +59,7 @@
 | **Privileged job-поды** | **0 privileged job-подов** — удалённый BuildKit |
 | **Дрифт пересборок** | **1x неизменяемая сборка** на все окружения |
 
-> 🚀 Тег: **delivery** — напрямую питает **[gitops-flux-canary →](https://github.com/devops-uz-support/gitops-flux-canary/blob/main/README.ru.md)**.
+> 🚀 Тег: **delivery** — напрямую питает **[gitops-flux-canary →](https://github.com/nzhukov-ops/gitops-flux-canary/blob/main/README.ru.md)**.
 
 ---
 
@@ -186,15 +186,15 @@ zero-trust-cicd/
 <div align="center">
 
 <p>
-  <a href="https://github.com/devops-uz-support/devops-uz-support/blob/main/README.ru.md#track-c">🏠 <b>Назад к портфолио</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/devops-uz-support/helm-platform-charts/blob/main/README.ru.md"><b>helm-platform-charts</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/devops-uz-support/gitops-flux-canary/blob/main/README.ru.md"><b>gitops-flux-canary</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops/nzhukov-ops/blob/main/README.ru.md#track-c">🏠 <b>Назад к портфолио</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops/helm-platform-charts/blob/main/README.ru.md"><b>helm-platform-charts</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nzhukov-ops/gitops-flux-canary/blob/main/README.ru.md"><b>gitops-flux-canary</b></a> &nbsp;·&nbsp;
   <a href="#deploy">запуск</a> &nbsp;·&nbsp;
   <a href="#security">безопасность</a> &nbsp;·&nbsp;
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Автор и архитектор: <a href="https://devops-uz-support.github.io/ru/">Николай Жуков</a> (<a href="https://github.com/devops-uz-support">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Тема: delivery.</b></p>
+<p><b>Автор и архитектор: <a href="https://nzhukov-ops.github.io/ru/">Николай Жуков</a> (<a href="https://github.com/nzhukov-ops">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Тема: delivery.</b></p>
 
 <p><sub>#CICD &nbsp;·&nbsp; #GitLabCI &nbsp;·&nbsp; #BuildKit &nbsp;·&nbsp; #Trivy &nbsp;·&nbsp; #ZeroTrust</sub></p>
 
