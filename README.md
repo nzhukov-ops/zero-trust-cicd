@@ -194,7 +194,7 @@ Built-in garbage collection caps cache growth automatically on the persistent PV
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Maintained by <a href="https://nzhukov-ops.github.io">Nick Zhukov</a> (<a href="https://github.com/nzhukov-ops">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Topic: delivery.</b></p>
+<p><b>Maintained by <a href="https://nzhukov-ops.github.io">Nick Zhukov</a> (<a href="https://github.com/nzhukov-ops">nzhukov-ops</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Topic: delivery.</b></p>
 
 <p><sub>#CICD &nbsp;·&nbsp; #GitLabCI &nbsp;·&nbsp; #BuildKit &nbsp;·&nbsp; #Trivy &nbsp;·&nbsp; #ZeroTrust</sub></p>
 

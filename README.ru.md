@@ -194,7 +194,7 @@ zero-trust-cicd/
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Автор и архитектор: <a href="https://nzhukov-ops.github.io/ru/">Николай Жуков</a> (<a href="https://github.com/nzhukov-ops">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Тема: delivery.</b></p>
+<p><b>Автор и архитектор: <a href="https://nzhukov-ops.github.io/ru/">Николай Жуков</a> (<a href="https://github.com/nzhukov-ops">nzhukov-ops</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Тема: delivery.</b></p>
 
 <p><sub>#CICD &nbsp;·&nbsp; #GitLabCI &nbsp;·&nbsp; #BuildKit &nbsp;·&nbsp; #Trivy &nbsp;·&nbsp; #ZeroTrust</sub></p>
 
