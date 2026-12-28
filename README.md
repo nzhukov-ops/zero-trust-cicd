@@ -22,6 +22,12 @@
 [![Trivy](https://img.shields.io/badge/SCAN-TRIVY%20CVE-1904DA?style=for-the-badge)](#features)
 
 <p>
+  <a href="https://github.com/devops-uz-support/zero-trust-cicd/actions/workflows/ci.yml"><img src="https://github.com/devops-uz-support/zero-trust-cicd/actions/workflows/ci.yml/badge.svg" alt="Dockerfile &amp; Pipeline Lint" /></a>
+  &nbsp;·&nbsp;
+  <img src="https://img.shields.io/badge/CHECKS-HADOLINT%20%7C%20YAMLLINT%20%7C%20KUBECONFORM-10B981?style=flat-square" alt="Checks: hadolint, yamllint, kubeconform" />
+</p>
+
+<p>
   <a href="#overview">💎 <b>Overview</b></a> &nbsp;·&nbsp;
   <a href="#features">✨ <b>Features</b></a> &nbsp;·&nbsp;
   <a href="#how-it-works">⚡ <b>How It Works</b></a> &nbsp;·&nbsp;
@@ -188,7 +194,7 @@ Built-in garbage collection caps cache growth automatically on the persistent PV
   <a href="#faq">faq</a>
 </p>
 
-<p><b>Part of the <a href="https://github.com/devops-uz-support">DevOps Portfolio</a> — Topic: delivery.</b></p>
+<p><b>Maintained by <a href="https://devops-uz-support.github.io">Nick Zhukov</a> (<a href="https://github.com/devops-uz-support">devops-uz-support</a>) — Senior DevOps Engineer &amp; Infrastructure Architect · Topic: delivery.</b></p>
 
 <p><sub>#CICD &nbsp;·&nbsp; #GitLabCI &nbsp;·&nbsp; #BuildKit &nbsp;·&nbsp; #Trivy &nbsp;·&nbsp; #ZeroTrust</sub></p>
 
