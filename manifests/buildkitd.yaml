@@ -19,7 +19,22 @@ spec:
       type: kubernetes.io/dockerconfigjson
       data:
         .dockerconfigjson: |
-          {"auths":{"registry.internal.example.com:8082":{"username":"{{ .user }}","password":"{{ .pass }}"},"registry.internal.example.com:8086":{"username":"{{ .user }}","password":"{{ .pass }}"},"registry.internal.example.com:8087":{"username":"{{ .user }}","password":"{{ .pass }}"}}}
+          {
+            "auths": {
+              "registry.internal.example.com:8082": {
+                "username": "{{ .user }}",
+                "password": "{{ .pass }}"
+              },
+              "registry.internal.example.com:8086": {
+                "username": "{{ .user }}",
+                "password": "{{ .pass }}"
+              },
+              "registry.internal.example.com:8087": {
+                "username": "{{ .user }}",
+                "password": "{{ .pass }}"
+              }
+            }
+          }
   data:
     - secretKey: user
       remoteRef:
@@ -66,7 +81,7 @@ metadata:
 spec:
   replicas: 1
   strategy:
-    type: Recreate # RWO PVC attached to a single daemon
+    type: Recreate  # RWO PVC attached to a single daemon
   selector:
     matchLabels:
       app: buildkitd
@@ -88,7 +103,7 @@ spec:
             - --addr=tcp://0.0.0.0:1234
             - --config=/etc/buildkit/buildkitd.toml
           securityContext:
-            privileged: true # Isolated behind NetworkPolicy; runner job pods remain unprivileged
+            privileged: true  # Isolated behind NetworkPolicy; runner job pods remain unprivileged
           ports:
             - name: buildkit
               containerPort: 1234
